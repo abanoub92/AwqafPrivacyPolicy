@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy - Awqaf Attend | GENERAL AUTHORITY FOR AWQAF</title>
+  <style>
+    :root {
+      --primary-green: #007A53;
+      --dark-green: #00593C;
+      --light-green-bg: #F2F8F6;
+      --accent-border: #CBE3DB;
+      --text-dark: #1E293B;
+      --text-muted: #475569;
+      --bg-page: #F8FAFC;
+      --white: #FFFFFF;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-dark);
+      line-height: 1.7;
+    }
+
+    /* Header */
+    header {
+      background-color: var(--white);
+      border-bottom: 3px solid var(--primary-green);
+      padding: 1rem 2rem;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    }
+
+    .header-container {
+      max-width: 1000px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .logo-wrapper {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      text-decoration: none;
+    }
+
+    .logo-wrapper img {
+      height: 56px;
+      width: auto;
+      object-fit: contain;
+    }
+
+    .nav-links a {
+      color: var(--primary-green);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      padding: 0.5rem 1rem;
+      border-radius: 6px;
+      transition: background-color 0.2s ease;
+    }
+
+    .nav-links a:hover {
+      background-color: var(--light-green-bg);
+    }
+
+    /* Hero Banner */
+    .hero {
+      background: linear-gradient(135deg, var(--primary-green) 0%, var(--dark-green) 100%);
+      color: var(--white);
+      padding: 3rem 2rem;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+    }
+
+    .hero p {
+      font-size: 1.05rem;
+      opacity: 0.92;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    .badge {
+      display: inline-block;
+      background-color: rgba(255, 255, 255, 0.16);
+      padding: 0.3rem 0.9rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      margin-top: 1rem;
+      letter-spacing: 0.3px;
+    }
+
+    /* Main Content Card */
+    main {
+      max-width: 920px;
+      margin: -1.5rem auto 3rem;
+      padding: 0 1.25rem;
+    }
+
+    .policy-card {
+      background-color: var(--white);
+      border-radius: 12px;
+      padding: 2.5rem;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+      border: 1px solid #E2E8F0;
+    }
+
+    .summary-box {
+      background-color: var(--light-green-bg);
+      border-left: 4px solid var(--primary-green);
+      padding: 1.25rem 1.5rem;
+      border-radius: 0 8px 8px 0;
+      margin-bottom: 2rem;
+    }
+
+    .summary-box p {
+      color: var(--text-dark);
+      font-size: 0.98rem;
+    }
+
+    section {
+      margin-bottom: 2.25rem;
+      padding-bottom: 1.75rem;
+      border-bottom: 1px solid #E2E8F0;
+    }
+
+    section:last-of-type {
+      border-bottom: none;
+      margin-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    h2 {
+      color: var(--primary-green);
+      font-size: 1.35rem;
+      margin-bottom: 0.85rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    h3 {
+      color: var(--dark-green);
+      font-size: 1.08rem;
+      margin: 1.1rem 0 0.5rem;
+    }
+
+    p {
+      margin-bottom: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    ul {
+      padding-left: 1.4rem;
+      margin-bottom: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    li {
+      margin-bottom: 0.55rem;
+    }
+
+    li strong {
+      color: var(--text-dark);
+    }
+
+    a {
+      color: var(--primary-green);
+      text-decoration: underline;
+    }
+
+    a:hover {
+      color: var(--dark-green);
+    }
+
+    /* Contact Card */
+    .contact-box {
+      background-color: var(--light-green-bg);
+      border: 1px solid var(--accent-border);
+      border-radius: 8px;
+      padding: 1.25rem 1.5rem;
+      margin-top: 1rem;
+    }
+
+    .contact-box ul {
+      list-style: none;
+      padding-left: 0;
+      margin-bottom: 0;
+    }
+
+    /* Footer */
+    footer {
+      background-color: var(--dark-green);
+      color: var(--white);
+      text-align: center;
+      padding: 2rem 1.5rem;
+      font-size: 0.9rem;
+    }
+
+    footer a {
+      color: #A7F3D0;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 640px) {
+      .policy-card {
+        padding: 1.5rem;
+      }
+      .hero h1 {
+        font-size: 1.6rem;
+      }
+      .logo-wrapper img {
+        height: 44px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="header-container">
+      <a href="https://awqaf.gov.sa" class="logo-wrapper" target="_blank" rel="noopener noreferrer">
+        <img src="awqaf-logo.png" alt="GENERAL AUTHORITY FOR AWQAF Logo" />
+      </a>
+      <nav class="nav-links">
+        <a href="https://awqaf.gov.sa" target="_blank" rel="noopener noreferrer">Official Website &rarr;</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Banner -->
+  <div class="hero">
+    <h1>Privacy Policy for Awqaf Attend</h1>
+    <p>Published by GENERAL AUTHORITY FOR AWQAF</p>
+    <span class="badge">Effective Date: December 20, 2026</span>
+  </div>
+
+  <!-- Main Policy Content -->
+  <main>
+    <div class="policy-card">
+
+      <div class="summary-box">
+        <p>
+          This Privacy Policy applies to the <strong>Awqaf Attend</strong> mobile application, developed and published by <strong>GENERAL AUTHORITY FOR AWQAF</strong> ("we," "us," or "our") via <a href="https://awqaf.gov.sa" target="_blank" rel="noopener noreferrer">awqaf.gov.sa</a>. We are committed to protecting employee privacy and never sell personal data to third parties.
+        </p>
+      </div>
+
+      <section>
+        <h2>1. Scope of This Policy</h2>
+        <p>
+          This document governs data collection, use, and storage for the <strong>Awqaf Attend</strong> application on Google Play and related workforce attendance services operated by <strong>GENERAL AUTHORITY FOR AWQAF</strong>. It does not cover external websites or third-party platforms that maintain their own privacy notices.
+        </p>
+      </section>
+
+      <section>
+        <h2>2. Information We Collect</h2>
+
+        <h3>Information You Provide</h3>
+        <ul>
+          <li><strong>Account Credentials:</strong> Employee identification details, passwords, and optional profile photos used to verify your identity within the attendance system.</li>
+          <li><strong>Attendance &amp; Leave Requests:</strong> Time logs, leave submissions, excuse requests, manual time adjustments, and clock-in/clock-out records sent to our internal servers.</li>
+        </ul>
+
+        <h3>Device &amp; Sensor Data</h3>
+        <ul>
+          <li><strong>GPS Location Data:</strong> Collected only when you use location-based clock-in (Geo Punch) or enable Auto Tracking in app settings. Location data is used strictly to verify attendance boundaries and is never shared externally. You may toggle the Auto Tracking audio alert or disable location permissions anytime in your device settings.</li>
+          <li><strong>Facial Recognition Data:</strong> Extracted facial geometry features used solely to verify employee identity during attendance checks. Raw photos are not permanently retained on recognition servers, and biometric data is never disclosed to external parties.</li>
+          <li><strong>Device Permissions:</strong> Access to your camera, photo library, or mobile IP address when required to upload profile images, submit documentation, or log attendance activity.</li>
+        </ul>
+
+        <h3>Authentication &amp; System Logs</h3>
+        <ul>
+          <li><strong>Federated Sign-In:</strong> If you log in via supported enterprise identity providers (such as Microsoft or Google), we receive basic profile identifiers needed to authenticate your session.</li>
+          <li><strong>Push Notifications:</strong> Device tokens used to deliver attendance alerts through Google Cloud Messaging or Apple Push Notification Service, which you can disable in your device settings.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>3. How We Use Your Information</h2>
+        <p>We process collected information exclusively to:</p>
+        <ul>
+          <li>Authenticate users and maintain employee attendance records.</li>
+          <li>Process leave, excuse, and manual adjustment workflows.</li>
+          <li>Prevent unauthorized access, ensure system security, and comply with legal or regulatory obligations.</li>
+          <li>Improve app stability, diagnose technical issues, and provide internal user support.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>4. Data Sharing &amp; Disclosure</h2>
+        <ul>
+          <li><strong>Internal Access:</strong> Access is restricted to authorized personnel and system administrators of <strong>GENERAL AUTHORITY FOR AWQAF</strong> on a strict need-to-know basis.</li>
+          <li><strong>Service Providers:</strong> Trusted technical contractors bound by confidentiality and security agreements may process data solely to maintain and support our infrastructure.</li>
+          <li><strong>Legal Compliance:</strong> We may disclose information when required by applicable law, court order, or government regulations.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>5. Data Retention &amp; Deletion</h2>
+        <ul>
+          <li><strong>Active Employment:</strong> Personal and attendance records are retained for as long as your employment or system account remains active, or as required by statutory record-keeping laws.</li>
+          <li><strong>Termination &amp; Removal:</strong> Upon end of service or account deactivation, biometric and auto-tracking location data are permanently erased, and active database records are purged or anonymized within 30 days (with backup copies cleared within an additional 30 days).</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>6. Your Privacy Rights</h2>
+        <p>Depending on applicable data protection laws, you have the right to:</p>
+        <ul>
+          <li>Request access to or a copy of the personal information we hold about you.</li>
+          <li>Request correction of inaccurate or incomplete profile details.</li>
+          <li>Request deletion or restriction of processing where data is no longer required.</li>
+          <li>Withdraw consent for optional permissions (such as Auto Tracking or push notifications) at any time.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>7. Children's Privacy</h2>
+        <p>
+          <strong>Awqaf Attend</strong> is an enterprise workforce application not intended for individuals under 16 years of age. We do not knowingly collect personal data from minors.
+        </p>
+      </section>
+
+      <section>
+        <h2>8. Policy Updates &amp; Contact Information</h2>
+        <p>
+          We may update this Privacy Policy periodically and will post the revised version at <a href="https://awqaf.gov.sa" target="_blank" rel="noopener noreferrer">https://awqaf.gov.sa</a> with an updated effective date.
+        </p>
+        <div class="contact-box">
+          <p style="margin-bottom: 0.5rem; color: var(--text-dark);"><strong>For privacy inquiries, data access requests, or technical support regarding Awqaf Attend:</strong></p>
+          <ul>
+            <li><strong>Legal Entity &amp; Developer:</strong> GENERAL AUTHORITY FOR AWQAF</li>
+            <li><strong>Application Name:</strong> Awqaf Attend</li>
+            <li><strong>Website:</strong> <a href="https://awqaf.gov.sa" target="_blank" rel="noopener noreferrer">https://awqaf.gov.sa</a></li>
+            <li><strong>Support Email:</strong> <a href="mailto:support@awqaf.gov.sa">support@awqaf.gov.sa</a></li>
+          </ul>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 GENERAL AUTHORITY FOR AWQAF. All Rights Reserved. | <a href="https://awqaf.gov.sa" target="_blank" rel="noopener noreferrer">awqaf.gov.sa</a></p>
+  </footer>
+
+</body>
+</html>
